@@ -11,6 +11,12 @@ The official organization for Meerkatt AI, created and maintained by [agenticlla
 
 </div>
 
+## Products and monorepos
+
+| Product | What it does | Source |
+| --- | --- | --- |
+| **Fraxplay** | Faze clan and E-sports onchain gaming| [`Fraxplay`](https://github.com/minxydev/FraxPlay) |
+
 
 
 ## Deployed Contracts
