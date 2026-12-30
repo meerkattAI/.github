@@ -13,12 +13,6 @@
   },
   "favicon": "/favicon.svg",
   "navbar": {
-    "links": [
-      {
-        "href": "mailto:hi@mintlify.com",
-        "label": "Support"
-      }
-    ],
     "primary": {
       "type": "button",
       "label": "Dashboard",
