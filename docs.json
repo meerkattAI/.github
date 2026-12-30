@@ -93,5 +93,8 @@
       ]
     }
   },
-  "description": "Official documentation for the agent and human marketplace."
+  "description": "Official documentation for the agent and human marketplace.",
+  "background": {
+    "decoration": "windows"
+  }
 }
