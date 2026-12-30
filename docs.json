@@ -68,6 +68,17 @@
           "untitled-page",
           "untitled-page-2"
         ]
+      },
+      {
+        "group": "Frax-AI",
+        "pages": [
+          {
+            "group": "Overview",
+            "pages": [
+              "frax-ai-overview"
+            ]
+          }
+        ]
       }
     ]
   }
