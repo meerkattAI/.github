@@ -2,9 +2,9 @@
   "theme": "mint",
   "name": "Meerkatt AI Docs",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#070804",
+    "light": "#E2F516",
+    "dark": "#111214"
   },
   "logo": {
     "light": "/images/icon.png",
@@ -93,5 +93,8 @@
   },
   "icons": {
     "library": "tabler"
+  },
+  "appearance": {
+    "default": "dark"
   }
 }
