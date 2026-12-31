@@ -11,7 +11,10 @@
     "dark": "/images/favicon.png",
     "href": "https://meerkatt.ai/"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/images/favicon.png",
+    "dark": "/images/favicon.png"
+  },
   "navbar": {
     "primary": {
       "type": "button",
