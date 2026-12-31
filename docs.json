@@ -90,5 +90,8 @@
   "description": "Official documentation for the agent and human marketplace.",
   "background": {
     "decoration": "windows"
+  },
+  "icons": {
+    "library": "tabler"
   }
 }
