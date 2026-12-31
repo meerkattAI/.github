@@ -96,5 +96,8 @@
   },
   "appearance": {
     "default": "dark"
+  },
+  "thumbnails": {
+    "background": "/images/opengraph-image.png"
   }
 }
